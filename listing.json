@@ -1,0 +1,19 @@
+{
+  "name": "dsh-quick-copy",
+  "displayName": { "en": "Quick Copy", "zh": "对话一键导出" },
+  "tagline": {
+    "en": "Export any conversation as Markdown, text or Word .docx in one call.",
+    "zh": "把对话一键导出为 Markdown、纯文本或 Word 文档"
+  },
+  "description": {
+    "en": "Paste a conversation and export it as a structured document: Markdown, plain text or Word .docx with title and timestamp. Code blocks, tables and list levels are preserved; export the whole session or only messages you pick (1,3-5). No config, no API key.",
+    "zh": "粘贴对话即可导出结构化文档：Markdown、纯文本或 Word（.docx），自动带标题与时间戳；代码块、表格、列表层级原样保留；支持只导出选中的消息（1,3-5）。零配置、零密钥。"
+  },
+  "tags": ["dsh", "export", "markdown", "docx", "word", "conversation", "report"],
+  "tools": ["quick_copy_export", "quick_copy_preview"],
+  "commands": ["copy-export"],
+  "install": "dsh plugin --profile web add dsh-quick-copy",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick Copy",
+    "description": "Export a conversation as a structured document: Markdown, plain text or Word .docx, keeping code blocks, tables and list levels, with title and timestamp."
+  }
+}
