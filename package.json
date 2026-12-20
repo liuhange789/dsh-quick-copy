@@ -1,8 +1,8 @@
 {
   "name": "dsh-quick-copy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Export a conversation as a structured document: Markdown, plain text or Word .docx with title and timestamp, keeping code blocks, tables and list levels. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "export", "markdown", "docx", "word", "conversation", "report", "weekly"],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "export", "markdown", "docx", "word", "conversation", "report", "weekly","导出对话","导出Word","文档导出"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
